@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 
 class AppColors {
-  static const Color primary = Color(0xFFBD0081);
-  static const Color primaryLight = Color(0xFFE91E9E);
-  static const Color primaryDark = Color(0xFF8A005F);
+  static const Color primary = Color(0xFFFFC107);
+  static const Color primaryLight = Color(0xFFFFD54F);
+  static const Color primaryDark = Color(0xFFF57F17);
   
   static const Color background = Color(0xFF121212);
   static const Color surface = Color(0xFF1E1E1E);
@@ -19,8 +19,8 @@ class AppColors {
   static const Color error = Color(0xFFF44336);
   static const Color info = Color(0xFF2196F3);
   
-  static const Color cardGradientStart = Color(0xFF2D1F3D);
-  static const Color cardGradientEnd = Color(0xFF1A1A2E);
+  static const Color cardGradientStart = Color(0xFF3D3520);
+  static const Color cardGradientEnd = Color(0xFF2E2A1A);
   
   static const Color beginner = Color(0xFF4CAF50);
   static const Color intermediate = Color(0xFFFF9800);
